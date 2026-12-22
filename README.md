@@ -1,133 +1,98 @@
+![Zahra Al Hasane. Cyber Security, SOC Analysis and Cloud Security. Newcastle upon Tyne, United Kingdom.](assets/profile-banner.png)
 
-<h1 align="center">Zahra Al Hasane</h1>
+[LinkedIn](https://www.linkedin.com/in/zahra-al-hasaene-3302393b7/) · [Portfolio website](https://alhasaenezahra-cyber.github.io/) · [All repositories](https://github.com/alhasaenezahra-cyber?tab=repositories)
 
-<h3 align="center">
-Cyber Security | SOC Analysis | Cloud Security
-</h3>
+Based in Newcastle upon Tyne, I am building practical cybersecurity skills through Google Skills labs, simulated SOC investigations and an authorised home lab. My projects document how I review alerts, validate cloud controls and turn technical evidence into clear findings. These projects reflect practical training and independent study. I am open to UK entry-level and trainee opportunities, with a preference for remote roles.
 
-<p align="center">
-Newcastle upon Tyne, United Kingdom
-</p>
+## Featured projects
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/zahra-al-hasaene-3302393b7/">
-    <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://alhasaenezahra-cyber.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-View_Projects-008080?style=for-the-badge&logo=github" alt="Portfolio"/>
-  </a>
-</p>
+### SOC and endpoint investigation
 
----
+<table>
+  <tr>
+    <td valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/thm-soc-analyst-investigation">SOC Analyst Investigation</a></strong></p>
+      <p>TryHackMe simulation covering alert triage, authentication evidence and escalation decisions.</p>
+    </td>
+    <td valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/Wazuh-FIM-PowerShell-Investigation">Wazuh File Integrity Monitoring</a></strong></p>
+      <p>Correlates file-change alerts and verifies hashes from an authorised Windows lab exercise.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/wazuh-soc-failed-login-investigation">Wazuh Failed Login Investigation</a></strong></p>
+      <p>Reviews Windows authentication events and the corresponding SIEM alerts in a home-lab investigation.</p>
+    </td>
+  </tr>
+</table>
 
-## Professional Profile
+### Cloud and network security
 
-I am an aspiring Cyber Security Analyst based in the United Kingdom, developing practical skills in Security Operations Centre (SOC) analysis, cloud security, incident investigation and defensive security.
+<table>
+  <tr>
+    <td valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/GSP698-Google-Cloud-Security-Assessment">Google Cloud Security Assessment</a></strong></p>
+      <p>GSP698 guided lab using Cloud Asset Inventory, CFT Scorecard and policy-as-code to review storage exposure and IAM grants.</p>
+    </td>
+    <td valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/GSP178-Private-Kubernetes-Cluster-Security">Private Kubernetes Cluster Security</a></strong></p>
+      <p>GSP178 guided lab covering private GKE workers, VPC addressing and restricted administrative access.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/gcp-packet-mirroring-suricata-gsp474">Cloud Network Monitoring</a></strong></p>
+      <p>GSP474 guided lab configuring Packet Mirroring and a Suricata IDS collector.</p>
+    </td>
+    <td valign="top">
+      <p><strong><a href="https://github.com/alhasaenezahra-cyber/Python-Port-Scanner">Python Port Scanner</a></strong></p>
+      <p>Network security scripting and authorised lab testing.</p>
+    </td>
+  </tr>
+</table>
 
-Through hands-on Google Cloud labs, simulated SOC investigations and my own cybersecurity home lab, I have developed practical experience in security monitoring, log analysis, access control, network security and technical documentation.
+## Technical skills
 
-I am seeking an entry-level opportunity in cyber security where I can contribute, continue learning and develop as a security professional.
+### Monitoring, investigation and network visibility
 
----
+![Wazuh](assets/badges/wazuh.svg)
+![Wireshark](assets/badges/wireshark.svg)
+![Suricata](assets/badges/suricata.svg)
+![Nmap](assets/badges/nmap.svg)
 
-## Core Security Skills
+Alert triage, SIEM monitoring, log analysis, evidence collection, investigation reporting, packet analysis, intrusion detection and file integrity monitoring.
 
-| Security Domain | Practical Skills |
-|---|---|
-| Security Operations | Alert triage, SIEM monitoring and log analysis |
-| Incident Response | Event investigation, evidence collection and reporting |
-| Cloud Security | Google Cloud IAM, KMS, VPC, security policies and GKE |
-| Network Security | Traffic analysis, packet mirroring and intrusion detection |
-| Endpoint Security | Windows event logs and file integrity monitoring |
-| Infrastructure | Linux, Windows and Proxmox VE |
-| Security Automation | Python, Bash, PowerShell and SQL fundamentals |
+### Cloud, platforms and virtualisation
 
----
+![Google Cloud](assets/badges/google-cloud.svg)
+![Kubernetes](assets/badges/kubernetes.svg)
+![Linux](assets/badges/linux.svg)
+![Windows](assets/badges/windows.svg)
+![Proxmox VE](assets/badges/proxmox-ve.svg)
 
-## Technical Toolkit
+Google Cloud IAM, KMS, VPC networking, policy evaluation and GKE. My home lab uses Proxmox VE, a Wazuh server and Windows agents for authentication and endpoint monitoring, alongside Linux system and log analysis.
 
-<p align="center">
-<img src="https://img.shields.io/badge/Wazuh-SIEM-0055A4?style=for-the-badge" alt="Wazuh"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Suricata-IDS-EF3B2D?style=for-the-badge" alt="Suricata"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/PowerShell-0078D4?style=for-the-badge" alt="PowerShell"/>
-<img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/Nmap-Network_Analysis-0B3D91?style=for-the-badge" alt="Nmap"/>
-<img src="https://img.shields.io/badge/SQL-Database_Queries-336791?style=for-the-badge" alt="SQL"/>
-</p>
+### Scripting, data and web design
 
----
+![Python](assets/badges/python.svg)
+![Bash](assets/badges/bash.svg)
+![PowerShell](assets/badges/powershell.svg)
+![SQL](assets/badges/sql.svg)
+![HTML](assets/badges/html.svg)
 
-## Featured Cyber Security Projects
+Python, Bash and PowerShell for practical scripting, with SQL fundamentals. My previous background in HTML web design informs how I structure project pages, present evidence and make technical write-ups easy to navigate. [Personal website](https://zahra-alhasane.carrd.co/)
 
-| Project | Practical Focus |
-|---|---|
-| [Google Cloud Security Assessment](https://github.com/alhasaenezahra-cyber/GSP698-Google-Cloud-Security-Assessment) | CFT Scorecard, policy auditing and Cloud Asset Inventory |
-| [Cloud Network Monitoring](https://github.com/alhasaenezahra-cyber/gcp-packet-mirroring-suricata-gsp474) | Packet Mirroring, Suricata IDS and threat detection |
-| [Private Kubernetes Cluster Security](https://github.com/alhasaenezahra-cyber/GSP178-Private-Kubernetes-Cluster-Security) | Private GKE, VPC networking and access restrictions |
-| [SOC Analyst Investigation](https://github.com/alhasaenezahra-cyber/thm-soc-analyst-investigation) | Alert triage, authentication analysis and incident escalation |
-| [Wazuh File Integrity Monitoring](https://github.com/alhasaenezahra-cyber/Wazuh-FIM-PowerShell-Investigation) | Endpoint monitoring, hash verification and evidence correlation |
-| [Wazuh Failed Login Investigation](https://github.com/alhasaenezahra-cyber/wazuh-soc-failed-login-investigation) | Windows authentication logs and SIEM alert investigation |
-| [Python Port Scanner](https://github.com/alhasaenezahra-cyber/Python-Port-Scanner) | Network security scripting and authorised lab testing |
-
-[Explore all my repositories](https://github.com/alhasaenezahra-cyber?tab=repositories)
-
----
-
-## Cyber Security Home Lab
-
-My personal learning environment supports practical security monitoring, endpoint investigation and incident response exercises.
-
-- Proxmox VE virtualisation
-- Wazuh SIEM server and Windows agents
-- Windows security event monitoring
-- Failed authentication investigation
-- File integrity monitoring
-- Linux system and log analysis
-- Network security testing in authorised environments
-
----
-
-## Professional Development
+## Professional development
 
 - Google Cybersecurity training through Coursera
 - Google Cloud Cybersecurity courses and practical Google Skills labs
 - Hack The Box Academy
 - TryHackMe SOC investigations
-- Independent cybersecurity home lab projects
+- Independent cybersecurity home-lab projects
 
-My repositories document practical training, technical findings and the skills developed through hands-on exercises.
+## Career interests
 
----
+Junior SOC Analyst, Cyber Security Analyst and Cloud Security Analyst roles. I am particularly interested in security operations, incident response and threat intelligence.
 
-## Career Interests
-
-- Junior SOC Analyst
-- Cyber Security Analyst
-- Cloud Security Analyst
-- Security Operations
-- Incident Response
-- Threat Intelligence
-
-Open to entry-level and trainee opportunities within the UK, with a preference for remote roles.
-
----
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/zahra-al-hasaene-3302393b7/)
-- [Cyber Security Portfolio](https://alhasaenezahra-cyber.github.io/)
-- [Personal Website](https://zahra-alhasane.carrd.co/)
-- [GitHub Projects](https://github.com/alhasaenezahra-cyber?tab=repositories)
-
----
-
-<p align="center">
-Committed to continuous learning, practical security skills and responsible cyber security.
-</p>
+[Connect on LinkedIn](https://www.linkedin.com/in/zahra-al-hasaene-3302393b7/) · [View the portfolio](https://alhasaenezahra-cyber.github.io/) · [Explore repositories](https://github.com/alhasaenezahra-cyber?tab=repositories)
